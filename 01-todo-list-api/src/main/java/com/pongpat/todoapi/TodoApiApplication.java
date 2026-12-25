@@ -1,13 +1,13 @@
-package com.example.todolistapi;
+package com.pongpat.todoapi;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class TodoListApiApplication {
+public class TodoApiApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(TodoListApiApplication.class, args);
+		SpringApplication.run(TodoApiApplication.class, args);
 	}
 
 }
