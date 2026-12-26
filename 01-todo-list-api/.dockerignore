@@ -1,0 +1,6 @@
+**
+!mvnw
+!pom.xml
+!.mvn/wrapper/maven-wrapper.properties
+!src/main/
+**/.env*
